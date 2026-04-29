@@ -1,0 +1,114 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-04-28T10:20:56.149664",
+    "tool_version": "1.0",
+    "report_format": "json"
+  },
+  "scan_info": {
+    "target_url": "http://testaspnet.vulnweb.com",
+    "authenticated": false,
+    "pages_scanned": 1,
+    "forms_found": 0,
+    "endpoints_found": 1,
+    "max_depth": 2,
+    "delay": 0.5,
+    "fast_scan": true,
+    "exclude_low": false,
+    "scan_type": "Unauthenticated",
+    "duration": "24.9 seconds",
+    "vulnerabilities_found": 5,
+    "security_posture": "Good",
+    "risk_score": 10,
+    "risk_percentage": 20.0
+  },
+  "executive_summary": {
+    "total_vulnerabilities": 5,
+    "severity_breakdown": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 5,
+      "Informational": 0
+    },
+    "vulnerability_types": {
+      "Security Misconfiguration": 5
+    },
+    "risk_score": 10,
+    "risk_percentage": 20.0,
+    "security_posture": "Good",
+    "scan_info": {
+      "target_url": "http://testaspnet.vulnweb.com",
+      "authenticated": false,
+      "pages_scanned": 1,
+      "forms_found": 0,
+      "endpoints_found": 1,
+      "max_depth": 2,
+      "delay": 0.5,
+      "fast_scan": true,
+      "exclude_low": false,
+      "scan_type": "Unauthenticated",
+      "duration": "24.9 seconds",
+      "vulnerabilities_found": 5,
+      "security_posture": "Good",
+      "risk_score": 10,
+      "risk_percentage": 20.0
+    }
+  },
+  "vulnerabilities": [
+    {
+      "type": "Security Misconfiguration",
+      "severity": "Low",
+      "url": "http://testaspnet.vulnweb.com",
+      "parameter": "HTTP Headers",
+      "payload": "N/A",
+      "evidence": "Missing security header: X-Frame-Options",
+      "description": "Missing X-Frame-Options header allows clickjacking attacks",
+      "remediation": "Add X-Frame-Options header to HTTP responses",
+      "cwe_id": "CWE-16"
+    },
+    {
+      "type": "Security Misconfiguration",
+      "severity": "Low",
+      "url": "http://testaspnet.vulnweb.com",
+      "parameter": "HTTP Headers",
+      "payload": "N/A",
+      "evidence": "Missing security header: X-Content-Type-Options",
+      "description": "Missing X-Content-Type-Options allows MIME type sniffing",
+      "remediation": "Add X-Content-Type-Options header to HTTP responses",
+      "cwe_id": "CWE-16"
+    },
+    {
+      "type": "Security Misconfiguration",
+      "severity": "Low",
+      "url": "http://testaspnet.vulnweb.com",
+      "parameter": "HTTP Headers",
+      "payload": "N/A",
+      "evidence": "Missing security header: X-XSS-Protection",
+      "description": "Missing X-XSS-Protection header",
+      "remediation": "Add X-XSS-Protection header to HTTP responses",
+      "cwe_id": "CWE-16"
+    },
+    {
+      "type": "Security Misconfiguration",
+      "severity": "Low",
+      "url": "http://testaspnet.vulnweb.com",
+      "parameter": "HTTP Headers",
+      "payload": "N/A",
+      "evidence": "Missing security header: Strict-Transport-Security",
+      "description": "Missing HSTS header allows protocol downgrade attacks",
+      "remediation": "Add Strict-Transport-Security header to HTTP responses",
+      "cwe_id": "CWE-16"
+    },
+    {
+      "type": "Security Misconfiguration",
+      "severity": "Low",
+      "url": "http://testaspnet.vulnweb.com",
+      "parameter": "HTTP Headers",
+      "payload": "N/A",
+      "evidence": "Missing security header: Content-Security-Policy",
+      "description": "Missing CSP header allows various injection attacks",
+      "remediation": "Add Content-Security-Policy header to HTTP responses",
+      "cwe_id": "CWE-16"
+    }
+  ]
+}

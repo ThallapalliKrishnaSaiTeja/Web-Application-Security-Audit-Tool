@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Application Security Audit Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #1976d2;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #1976d2;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .summary-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .summary-card h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.2em;
+        }
+        .summary-card .value {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .severity-critical { background: linear-gradient(135deg, #d32f2f, #f44336); }
+        .severity-high { background: linear-gradient(135deg, #f57c00, #ff9800); }
+        .severity-medium { background: linear-gradient(135deg, #fbc02d, #ffeb3b); color: #333; }
+        .severity-low { background: linear-gradient(135deg, #388e3c, #4caf50); }
+        .chart-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .vulnerabilities-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .vulnerabilities-table th,
+        .vulnerabilities-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .vulnerabilities-table th {
+            background-color: #1976d2;
+            color: white;
+            font-weight: bold;
+        }
+        .vulnerabilities-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .severity-badge {
+            padding: 4px 8px;
+            border-radius: 4px;
+            color: white;
+            font-weight: bold;
+            font-size: 0.8em;
+        }
+        .badge-critical { background-color: #d32f2f; }
+        .badge-high { background-color: #f57c00; }
+        .badge-medium { background-color: #fbc02d; color: #333; }
+        .badge-low { background-color: #388e3c; }
+        .badge-info { background-color: #1976d2; }
+        .section {
+            margin: 30px 0;
+        }
+        .section h2 {
+            color: #1976d2;
+            border-bottom: 2px solid #1976d2;
+            padding-bottom: 10px;
+        }
+        .remediation {
+            background-color: #e8f5e8;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Web Application Security Audit Report</h1>
+            <p>Generated on April 27, 2026 at 08:06 PM</p>
+            <p><strong>Target:</strong> http://testaspnet.vulnweb.com</p>
+        </div>
+
+        <div class="section">
+            <h2>Executive Summary</h2>
+            <p><strong>Security Posture:</strong> Good</p>
+            <p><strong>Risk Score:</strong> 10 (20.0%)</p>
+            
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <h3>Total Vulnerabilities</h3>
+                    <div class="value">5</div>
+                </div>
+                <div class="summary-card severity-critical">
+                    <h3>Critical</h3>
+                    <div class="value">0</div>
+                </div>
+                <div class="summary-card severity-high">
+                    <h3>High</h3>
+                    <div class="value">0</div>
+                </div>
+                <div class="summary-card severity-medium">
+                    <h3>Medium</h3>
+                    <div class="value">0</div>
+                </div>
+                <div class="summary-card severity-low">
+                    <h3>Low</h3>
+                    <div class="value">5</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Vulnerability Distribution</h2>
+            <div class="chart-container">
+                <img src="chart.png" alt="Vulnerability Distribution Chart" style="max-width: 100%; height: auto;">
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Detailed Vulnerability Findings</h2>
+            <table class="vulnerabilities-table">
+                <thead>
+                    <tr>
+                        <th>Type</th>
+                        <th>Severity</th>
+                        <th>URL</th>
+                        <th>Parameter</th>
+                        <th>Evidence</th>
+                        <th>Remediation</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <tr>
+                        <td>Security Misconfiguration</td>
+                        <td><span class="severity-badge badge-low">Low</span></td>
+                        <td style="word-break: break-all;">http://testaspnet.vulnweb.com</td>
+                        <td>HTTP Headers</td>
+                        <td>Missing security header: X-Frame-Options</td>
+                        <td>
+                            <div class="remediation">
+                                Add X-Frame-Options header to HTTP responses
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Security Misconfiguration</td>
+                        <td><span class="severity-badge badge-low">Low</span></td>
+                        <td style="word-break: break-all;">http://testaspnet.vulnweb.com</td>
+                        <td>HTTP Headers</td>
+                        <td>Missing security header: X-Content-Type-Options</td>
+                        <td>
+                            <div class="remediation">
+                                Add X-Content-Type-Options header to HTTP responses
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Security Misconfiguration</td>
+                        <td><span class="severity-badge badge-low">Low</span></td>
+                        <td style="word-break: break-all;">http://testaspnet.vulnweb.com</td>
+                        <td>HTTP Headers</td>
+                        <td>Missing security header: X-XSS-Protection</td>
+                        <td>
+                            <div class="remediation">
+                                Add X-XSS-Protection header to HTTP responses
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Security Misconfiguration</td>
+                        <td><span class="severity-badge badge-low">Low</span></td>
+                        <td style="word-break: break-all;">http://testaspnet.vulnweb.com</td>
+                        <td>HTTP Headers</td>
+                        <td>Missing security header: Strict-Transport-Security</td>
+                        <td>
+                            <div class="remediation">
+                                Add Strict-Transport-Security header to HTTP responses
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Security Misconfiguration</td>
+                        <td><span class="severity-badge badge-low">Low</span></td>
+                        <td style="word-break: break-all;">http://testaspnet.vulnweb.com</td>
+                        <td>HTTP Headers</td>
+                        <td>Missing security header: Content-Security-Policy</td>
+                        <td>
+                            <div class="remediation">
+                                Add Content-Security-Policy header to HTTP responses
+                            </div>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Scan Information</h2>
+            <p><strong>Scan Duration:</strong> 2.2 seconds</p>
+            <p><strong>Pages Scanned:</strong> 1</p>
+            <p><strong>Forms Analyzed:</strong> N/A</p>
+            <p><strong>Scan Type:</strong> Unauthenticated</p>
+        </div>
+
+        <div class="footer">
+            <p>Report generated by Web Application Security Audit Tool</p>
+        </div>
+    </div>
+</body>
+</html>

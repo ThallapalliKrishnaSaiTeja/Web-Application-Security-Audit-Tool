@@ -1,0 +1,54 @@
+{
+  "scan_id": "20260427_194122_b0a72908",
+  "created_at": "2026-04-27T19:41:42.210379",
+  "scan_info": {
+    "target_url": "http://testhtml5.vulnweb.com",
+    "authenticated": false,
+    "pages_scanned": 1,
+    "forms_found": 0,
+    "endpoints_found": 1,
+    "max_depth": 2,
+    "delay": 0.5,
+    "fast_scan": false,
+    "exclude_low": false,
+    "scan_type": "Unauthenticated",
+    "duration": "20.0 seconds"
+  },
+  "summary": {
+    "total": 0,
+    "by_severity": {},
+    "by_type": {}
+  },
+  "executive_summary": {
+    "total_vulnerabilities": 0,
+    "severity_breakdown": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0,
+      "Informational": 0
+    },
+    "vulnerability_types": {},
+    "risk_score": 0,
+    "risk_percentage": 0.0,
+    "security_posture": "Excellent",
+    "scan_info": {
+      "target_url": "http://testhtml5.vulnweb.com",
+      "scan_type": "Unauthenticated",
+      "pages_scanned": 1,
+      "forms_analyzed": 0,
+      "endpoints_discovered": 1,
+      "fast_scan": false,
+      "exclude_low": false
+    }
+  },
+  "files": {
+    "html": "report.html",
+    "json": "report.json",
+    "pdf": "report.pdf",
+    "csv": "findings.csv",
+    "text": "report.txt",
+    "chart": null,
+    "manifest": "manifest.json"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scan_id": "20260428_102123_0ffb8c4d",
+  "created_at": "2026-04-28T10:41:37.503989",
+  "scan_info": {
+    "target_url": "http://testasp.vulnweb.com",
+    "authenticated": false,
+    "pages_scanned": 23,
+    "forms_found": 10,
+    "endpoints_found": 23,
+    "max_depth": 2,
+    "delay": 0.0,
+    "fast_scan": true,
+    "exclude_low": false,
+    "scan_type": "Unauthenticated",
+    "duration": "1211.8 seconds"
+  },
+  "summary": {
+    "total": 124,
+    "by_severity": {
+      "Low": 115,
+      "Medium": 9
+    },
+    "by_type": {
+      "Security Misconfiguration": 115,
+      "Cross-Site Request Forgery": 9
+    }
+  },
+  "executive_summary": {
+    "total_vulnerabilities": 124,
+    "severity_breakdown": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 9,
+      "Low": 115,
+      "Informational": 0
+    },
+    "vulnerability_types": {
+      "Cross-Site Request Forgery": 9,
+      "Security Misconfiguration": 115
+    },
+    "risk_score": 266,
+    "risk_percentage": 21.451612903225804,
+    "security_posture": "Good",
+    "scan_info": {
+      "target_url": "http://testasp.vulnweb.com",
+      "scan_type": "Unauthenticated",
+      "pages_scanned": 23,
+      "forms_analyzed": 10,
+      "endpoints_discovered": 23,
+      "fast_scan": true,
+      "exclude_low": false
+    }
+  },
+  "files": {
+    "html": "report.html",
+    "json": "report.json",
+    "pdf": "report.pdf",
+    "csv": "findings.csv",
+    "text": "report.txt",
+    "chart": "chart.png",
+    "manifest": "manifest.json"
+  }
+}

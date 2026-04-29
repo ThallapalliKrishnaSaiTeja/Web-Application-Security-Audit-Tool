@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Security Audit Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="blob blob-a" aria-hidden="true"></div>
+    <div class="blob blob-b" aria-hidden="true"></div>
+
+    <main class="shell">
+        <section class="hero card">
+            <p class="eyebrow">Web Security Audit</p>
+            <h1>Scan websites from your browser</h1>
+        </section>
+
+        <section class="dashboard-grid">
+            <section class="scanner card">
+                <div class="section-head">
+                    <h2>Start a scan</h2>
+                    <span class="section-pill muted">Live controls</span>
+                </div>
+                <form id="scanForm" class="form-grid">
+                    <label>
+                        <span>Target URL</span>
+                        <input type="url" id="target" name="target" placeholder="https://example.com" required>
+                    </label>
+
+                    <label>
+                        <span>Max depth</span>
+                        <input type="number" id="max_depth" name="max_depth" min="1" max="8" value="2">
+                    </label>
+
+                    <label>
+                        <span>Delay (seconds)</span>
+                        <input type="number" id="delay" name="delay" min="0" step="0.1" value="0.5">
+                    </label>
+
+                    <label>
+                        <span>Authentication</span>
+                        <select id="auth_type" name="auth_type">
+                            <option value="none">None</option>
+                            <option value="form">Form</option>
+                            <option value="basic">Basic</option>
+                            <option value="bearer">Bearer token</option>
+                        </select>
+                    </label>
+
+                    <div id="authFields" class="auth-fields hidden">
+                        <label class="auth-user">
+                            <span>Username</span>
+                            <input type="text" id="username" name="username" autocomplete="username">
+                        </label>
+                        <label class="auth-pass">
+                            <span>Password</span>
+                            <input type="password" id="password" name="password" autocomplete="current-password">
+                        </label>
+                        <label class="auth-token hidden" id="tokenWrap">
+                            <span>Bearer token</span>
+                            <input type="text" id="token" name="token" placeholder="eyJ...">
+                        </label>
+                    </div>
+
+                    <label class="check">
+                        <input type="checkbox" id="fast_scan" name="fast_scan">
+                        <span>Fast scan mode</span>
+                    </label>
+
+                    <label class="check">
+                        <input type="checkbox" id="exclude_low" name="exclude_low">
+                        <span>Exclude low and informational findings</span>
+                    </label>
+
+                    <div class="form-actions">
+                        <button type="submit" id="scanBtn">Run security audit</button>
+                        <button type="button" id="stopBtn" class="stop-btn hidden">Stop security test</button>
+                    </div>
+                </form>
+
+                <div id="status" class="status hidden" role="status" aria-live="polite">
+                    <div class="spinner"></div>
+                    <p id="statusText">Scanning in progress...</p>
+                </div>
+
+                <p id="error" class="error hidden"></p>
+            </section>
+
+            <section class="card recent-card">
+                <div class="section-head recent-head">
+                    <h2>Recent activity</h2>
+                    <span class="section-pill muted">Available at startup</span>
+                </div>
+                <div class="recent-toolbar">
+                    <button type="button" id="exportAllBtn" class="ghost-btn">Export all recent as JSON</button>
+                    <button type="button" id="clearRecentBtn" class="ghost-btn danger">Delete all recent</button>
+                </div>
+                <div id="recentReports" class="recent-reports"></div>
+            </section>
+        </section>
+
+        <section id="results" class="results hidden">
+            <div class="results-grid">
+                <div class="card stats-card">
+                    <div class="section-head">
+                        <h2>Scan statistics</h2>
+                        <span class="section-pill" id="statsSummary">Live results</span>
+                    </div>
+                    <div class="stats-grid" id="statsGrid"></div>
+                </div>
+
+                <div class="card export-card">
+                    <div class="section-head">
+                        <h2>Export reports</h2>
+                        <span class="section-pill muted">Saved on the server</span>
+                    </div>
+                    <p class="export-copy">
+                        Download the scan bundle in multiple formats or open the full report package.
+                    </p>
+                    <div class="export-actions" id="exportActions"></div>
+                    <p id="reportLocation" class="report-location hidden"></p>
+                </div>
+            </div>
+
+            <div class="card chart-card">
+                <div class="section-head">
+                    <h2>Generated chart</h2>
+                    <span class="section-pill muted">From this scan</span>
+                </div>
+                <div class="chart-frame hidden" id="chartFrame">
+                    <img id="chartPreview" alt="Generated vulnerability chart">
+                </div>
+                <p id="chartFallback" class="chart-fallback hidden">No chart available for this scan.</p>
+            </div>
+
+            <div class="findings card">
+                <h2>Findings</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Severity</th>
+                                <th>Type</th>
+                                <th>URL</th>
+                                <th>Parameter</th>
+                                <th>Evidence</th>
+                            </tr>
+                        </thead>
+                        <tbody id="findingsBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

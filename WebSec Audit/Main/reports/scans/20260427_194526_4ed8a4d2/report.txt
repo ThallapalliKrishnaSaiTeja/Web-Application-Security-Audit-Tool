@@ -1,0 +1,913 @@
+================================================================================
+WEB APPLICATION SECURITY AUDIT REPORT
+================================================================================
+Generated: 2026-04-27 19:58:32
+Target: http://testasp.vulnweb.com
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Security Posture: Good
+Total Vulnerabilities: 127
+Risk Score: 278 (21.9%)
+
+SEVERITY BREAKDOWN
+----------------------------------------
+Medium: 12
+Low: 115
+
+DETAILED FINDINGS
+----------------------------------------
+
+MEDIUM SEVERITY:
+  1. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  2. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  3. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  4. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  5. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  6. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  7. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  8. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  9. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  10. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  11. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+  12. Cross-Site Request Forgery
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: form
+     Evidence: No CSRF token found in POST form
+     Remediation: Implement CSRF tokens in all state-changing forms
+     CWE ID: CWE-352
+
+
+LOW SEVERITY:
+  1. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  2. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  3. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  4. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  5. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  6. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  7. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  8. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  9. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  10. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  11. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Search.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  12. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Search.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  13. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Search.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  14. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Search.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  15. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Search.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  16. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Templatize.asp?item=html/about.html
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  17. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Templatize.asp?item=html/about.html
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  18. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Templatize.asp?item=html/about.html
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  19. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Templatize.asp?item=html/about.html
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  20. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Templatize.asp?item=html/about.html
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  21. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  22. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  23. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  24. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  25. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  26. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  27. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  28. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  29. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  30. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  31. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Default.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  32. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Default.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  33. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Default.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  34. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Default.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  35. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Default.asp
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  36. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  37. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  38. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  39. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  40. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  41. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  42. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  43. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  44. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  45. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  46. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  47. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  48. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  49. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  50. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  51. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  52. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  53. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  54. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  55. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  56. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=3
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  57. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=3
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  58. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=3
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  59. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=3
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  60. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showthread.asp?id=3
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  61. Security Misconfiguration
+     URL: http://testasp.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  62. Security Misconfiguration
+     URL: http://testasp.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  63. Security Misconfiguration
+     URL: http://testasp.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  64. Security Misconfiguration
+     URL: http://testasp.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  65. Security Misconfiguration
+     URL: http://testasp.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  66. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  67. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  68. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  69. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  70. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  71. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  72. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  73. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  74. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  75. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  76. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  77. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  78. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  79. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  80. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/showforum.asp?id=1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  81. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  82. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  83. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  84. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  85. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  86. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  87. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  88. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  89. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  90. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D0
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  91. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  92. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  93. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  94. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  95. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D1
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  96. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  97. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  98. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  99. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  100. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2Fshowforum%2Easp%3Fid%3D2
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  101. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  102. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  103. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  104. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  105. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Register.asp?RetURL=%2FTemplatize%2Easp%3Fitem%3Dhtml%2Fabout%2Ehtml
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  106. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  107. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  108. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  109. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  110. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FDefault%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+  111. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  112. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  113. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  114. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  115. Security Misconfiguration
+     URL: http://testasp.vulnweb.com/Login.asp?RetURL=%2FSearch%2Easp%3F
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+================================================================================

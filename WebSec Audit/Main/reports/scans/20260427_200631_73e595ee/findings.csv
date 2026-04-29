@@ -1,0 +1,6 @@
+type,severity,url,parameter,payload,evidence,remediation,cwe_id
+Security Misconfiguration,Low,http://testaspnet.vulnweb.com,HTTP Headers,N/A,Missing security header: X-Frame-Options,Add X-Frame-Options header to HTTP responses,CWE-16
+Security Misconfiguration,Low,http://testaspnet.vulnweb.com,HTTP Headers,N/A,Missing security header: X-Content-Type-Options,Add X-Content-Type-Options header to HTTP responses,CWE-16
+Security Misconfiguration,Low,http://testaspnet.vulnweb.com,HTTP Headers,N/A,Missing security header: X-XSS-Protection,Add X-XSS-Protection header to HTTP responses,CWE-16
+Security Misconfiguration,Low,http://testaspnet.vulnweb.com,HTTP Headers,N/A,Missing security header: Strict-Transport-Security,Add Strict-Transport-Security header to HTTP responses,CWE-16
+Security Misconfiguration,Low,http://testaspnet.vulnweb.com,HTTP Headers,N/A,Missing security header: Content-Security-Policy,Add Content-Security-Policy header to HTTP responses,CWE-16

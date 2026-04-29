@@ -1,0 +1,56 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-04-27T19:41:42.193727",
+    "tool_version": "1.0",
+    "report_format": "json"
+  },
+  "scan_info": {
+    "target_url": "http://testhtml5.vulnweb.com",
+    "authenticated": false,
+    "pages_scanned": 1,
+    "forms_found": 0,
+    "endpoints_found": 1,
+    "max_depth": 2,
+    "delay": 0.5,
+    "fast_scan": false,
+    "exclude_low": false,
+    "scan_type": "Unauthenticated",
+    "duration": "20.0 seconds",
+    "vulnerabilities_found": 0,
+    "security_posture": "Excellent",
+    "risk_score": 0,
+    "risk_percentage": 0.0
+  },
+  "executive_summary": {
+    "total_vulnerabilities": 0,
+    "severity_breakdown": {
+      "Critical": 0,
+      "High": 0,
+      "Medium": 0,
+      "Low": 0,
+      "Informational": 0
+    },
+    "vulnerability_types": {},
+    "risk_score": 0,
+    "risk_percentage": 0.0,
+    "security_posture": "Excellent",
+    "scan_info": {
+      "target_url": "http://testhtml5.vulnweb.com",
+      "authenticated": false,
+      "pages_scanned": 1,
+      "forms_found": 0,
+      "endpoints_found": 1,
+      "max_depth": 2,
+      "delay": 0.5,
+      "fast_scan": false,
+      "exclude_low": false,
+      "scan_type": "Unauthenticated",
+      "duration": "20.0 seconds",
+      "vulnerabilities_found": 0,
+      "security_posture": "Excellent",
+      "risk_score": 0,
+      "risk_percentage": 0.0
+    }
+  },
+  "vulnerabilities": []
+}

@@ -1,0 +1,56 @@
+================================================================================
+WEB APPLICATION SECURITY AUDIT REPORT
+================================================================================
+Generated: 2026-04-27 20:06:36
+Target: http://testaspnet.vulnweb.com
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Security Posture: Good
+Total Vulnerabilities: 5
+Risk Score: 10 (20.0%)
+
+SEVERITY BREAKDOWN
+----------------------------------------
+Low: 5
+
+DETAILED FINDINGS
+----------------------------------------
+
+LOW SEVERITY:
+  1. Security Misconfiguration
+     URL: http://testaspnet.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Frame-Options
+     Remediation: Add X-Frame-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  2. Security Misconfiguration
+     URL: http://testaspnet.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-Content-Type-Options
+     Remediation: Add X-Content-Type-Options header to HTTP responses
+     CWE ID: CWE-16
+
+  3. Security Misconfiguration
+     URL: http://testaspnet.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: X-XSS-Protection
+     Remediation: Add X-XSS-Protection header to HTTP responses
+     CWE ID: CWE-16
+
+  4. Security Misconfiguration
+     URL: http://testaspnet.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Strict-Transport-Security
+     Remediation: Add Strict-Transport-Security header to HTTP responses
+     CWE ID: CWE-16
+
+  5. Security Misconfiguration
+     URL: http://testaspnet.vulnweb.com
+     Parameter: HTTP Headers
+     Evidence: Missing security header: Content-Security-Policy
+     Remediation: Add Content-Security-Policy header to HTTP responses
+     CWE ID: CWE-16
+
+================================================================================
